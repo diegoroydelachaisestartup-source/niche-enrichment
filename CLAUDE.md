@@ -30,7 +30,6 @@ Write the question in the pull request (or, if none yet, as the run's last messa
 5. Deleting or rewriting merged work.
 6. Touching personal data, logins or security.
 7. Changing `SPEC.md`, this file, the CI workflow or the repo settings.
-8. Running an Expo build (EAS). Builds are counted: one per milestone at most, and only when the spec asks.
 
 ## Build or connect (third-party tools)
 When a **big block** is ahead (logins, payments and subscriptions, push notifications, analytics, search, data enrichment, maps…), check whether a ready-made service does it (for example Clerk for logins, RevenueCat or Superwall for subscriptions). If one fits, stop and propose it before coding the block yourself:
